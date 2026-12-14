@@ -71,14 +71,14 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
       <section className="shell pt-6 sm:pt-8">
         <article className="overflow-hidden rounded-[2.1rem] border border-slate-200 bg-white shadow-panel">
           <div className="grid gap-8 lg:grid-cols-[0.92fr_1.08fr] lg:items-stretch">
-            <div className="relative min-h-[320px] overflow-hidden">
+            <div className="relative min-h-[320px] overflow-hidden bg-slate-100">
               {post.coverImageUrl ? (
                 <Image
                   src={post.coverImageUrl}
                   alt={post.title}
                   fill
                   sizes="(max-width: 1023px) 100vw, 48vw"
-                  className="object-cover"
+                  className="object-contain"
                 />
               ) : (
                 <div
